@@ -19,8 +19,7 @@ Pour passer commande directement via WhatsApp, utilisez notre formulaire en lign
 - ✅ Calcul automatique des quantités
 - ✅ Envoi direct vers WhatsApp
 - ✅ Interface conviviale et professionnelle
-- ✅ Compatible mobile et desktop
-<!DOCTYPE html>
+- ✅ Compatible mobile et des
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
